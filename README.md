@@ -1,12 +1,56 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🛒 Redux Shopping Cart
 
-Currently, two official plugins are available:
+**A React shopping cart with global state managed by Redux Toolkit, products from a live REST API, and a Tailwind CSS UI.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-## Expanding the ESLint configuration
+</div>
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+- **Product listing** fetched from the [Fake Store API](https://fakestoreapi.com)
+- **Add to cart / remove from cart** with a Redux Toolkit slice
+- **Cart page** with live item count in the navbar
+- **Client-side routing** with React Router (`/` and `/cart`)
+- **Responsive UI** built with Tailwind CSS
+
+## 🧠 State management
+
+```
+src/store
+├── store.js       # configureStore()
+└── cartSlice.js   # add / remove reducers
+```
+
+Components read cart state with `useSelector` and update it with `useDispatch`, so the navbar badge and cart page always stay in sync.
+
+## 🏗️ Project structure
+
+```
+src
+├── App.jsx
+├── components   # Navbar, Products, Create, Read, Edit
+├── pages        # Home, Cart
+└── store        # Redux store + cart slice
+```
+
+## 🚀 Getting started
+
+```bash
+git clone https://github.com/mzeeshanraza/redux-shopping-cart.git
+cd redux-shopping-cart
+npm install
+npm run dev
+```
+
+---
+
+<div align="center">
+Built by <a href="https://github.com/mzeeshanraza">Muhammad Zeeshan Raza</a>
+</div>
